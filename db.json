@@ -1,0 +1,164 @@
+{
+  "resumes": [
+    {
+      "fullName": "Arjun Menon",
+      "location": "Bangalore, Karnataka",
+      "job": "Data Analyst",
+      "email": "arjun.nair@example.com",
+      "phone": "9876543210",
+      "linkedin": "https://www.linkedin.com/in/arjunnair",
+      "github": "https://github.com/arjunnair",
+      "degree": "B.Tech in Computer Science",
+      "college": "Rajagiri School of Engineering & Technology",
+      "year": "2025",
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Data Visualization",
+        "Power BI",
+        "Tableau",
+        "Data Cleaning",
+        "Statistical Analysis",
+        "Pandas",
+        "NumPy"
+      ],
+      "summary": "Detail-oriented data analyst skilled in collecting, analyzing, and interpreting complex datasets to support business decisions. Experienced in data visualization and reporting tools.",
+      "id": 1
+    },
+    {
+      "fullName": "Meera M",
+      "location": "Kochi, Kerala",
+      "job": "Backend Developer",
+      "email": "meera.thomas@example.com",
+      "phone": "9123456780",
+      "linkedin": "https://www.linkedin.com/in/meerathomas",
+      "github": "https://github.com/meerathomas",
+      "degree": "B.Sc Computer Science",
+      "college": "Christ University",
+      "year": "2024",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST API Development",
+        "Database Design",
+        "MongoDB",
+        "SQL",
+        "Authentication & Authorization",
+        "Server Security",
+        "API Integration",
+        "Git"
+      ],
+      "summary": "Backend developer experienced in building secure and scalable server-side applications. Skilled in REST API development, database management, and ensuring application performance and reliability.",
+      "id": 2
+    },
+    {
+      "fullName": "Meera Thomas",
+      "location": "Kochi, Kerala",
+      "job": "Backend Developer",
+      "email": "meera.thomas@example.com",
+      "phone": "9123456780",
+      "linkedin": "https://www.linkedin.com/in/meerathomas",
+      "github": "https://github.com/meerathomas",
+      "degree": "B.Sc Computer Science",
+      "college": "Christ University",
+      "year": "2024",
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "REST API Development",
+        "Database Design",
+        "MongoDB",
+        "SQL",
+        "Authentication & Authorization",
+        "Server Security",
+        "API Integration",
+        "Git"
+      ],
+      "summary": "Backend developer experienced in building secure and scalable server-side applications. Skilled in REST API development, database management, and ensuring application performance and reliability.",
+      "id": 3
+    },
+    {
+      "fullName": "Rahul Menon",
+      "location": "Kochi, Kerala",
+      "job": "Machine Learning Engineer",
+      "email": "rahul.menon@example.com",
+      "phone": "9123456780",
+      "linkedin": "https://linkedin.com/in/rahulmenon",
+      "github": "https://github.com/rahulmenon",
+      "degree": "B.Sc Computer Science",
+      "college": "Christ University",
+      "year": "2024",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "id": 4
+    },
+    {
+      "fullName": "Arjun",
+      "location": "Bangalore, Karnataka",
+      "job": "Data Scientist",
+      "email": "arjun.nair@example.com",
+      "phone": "9876543210",
+      "linkedin": "https://www.linkedin.com/in/arjunnair",
+      "github": "https://github.com/arjunnair",
+      "degree": "B.Tech in Computer Science",
+      "college": "Rajagiri School of Engineering & Technology",
+      "year": "2025",
+      "skills": [
+        "Python",
+        "Machine Learning",
+        "Statistics",
+        "Data Visualization",
+        "Pandas",
+        "NumPy",
+        "Deep Learning",
+        "Model Evaluation",
+        "Data Wrangling",
+        "SQL"
+      ],
+      "summary": "Data scientist with expertise in machine learning, statistical analysis, and predictive modeling. Skilled in transforming large datasets into actionable insights.",
+      "id": 6
+    }
+  ],
+  "downloads": [
+    {
+      "timeStamp": "26/11/2026,4:52:05 pm",
+      "resumeImg": "https://res.cloudinary.com/ht9nvelv/image/upload/v1795692124/c6ftlyrnmofy1nqc0y8g.png",
+      "resumeId": 1,
+      "jobRole": "Data Analyst",
+      "id": 1
+    },
+    {
+      "timeStamp": "26/11/2026,4:53:44 pm",
+      "resumeImg": "https://res.cloudinary.com/ht9nvelv/image/upload/v1795692223/woot1rqh9fb2izgxqkp9.png",
+      "resumeId": 2,
+      "jobRole": "Backend Developer",
+      "id": 2
+    },
+    {
+      "timeStamp": "26/11/2026,4:53:50 pm",
+      "resumeImg": "https://res.cloudinary.com/ht9nvelv/image/upload/v1795692228/j3cgl43ig5os2a85lh9k.png",
+      "resumeId": 3,
+      "jobRole": "Backend Developer",
+      "id": 3
+    },
+    {
+      "timeStamp": "27/11/2026,3:46:05 pm",
+      "resumeImg": "https://res.cloudinary.com/ht9nvelv/image/upload/v1795774563/fal2mo67gfwjq3dfqhfe.png",
+      "resumeId": 4,
+      "jobRole": "Machine Learning Engineer",
+      "id": 4
+    }
+  ]
+}
